@@ -35,6 +35,14 @@ Skill membutuhkan Node.js dan akses ke npm untuk memasang pustaka dan font.
 
 ## Contoh
 
+### Patokan mutu
+![Tiga poster dengan patokan mutu baru](contoh/patokan-mutu.jpg)
+
+![Empat poster: wajah sobek, arsip kolase, isi bentuk, zine maskot](contoh/selera-pinterest.jpg)
+
+### Tipografi
+![Empat poster: huruf dibentuk, serif majalah, gotik, surat kaleng](contoh/tipografi.jpg)
+
 ### Modern dan fungsional
 ![Lima gaya modern](contoh/kelompok-1.jpg)
 
