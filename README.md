@@ -1,11 +1,12 @@
 # Desainer Grafis
 
-Skill Claude yang membuat poster, feed, story, banner, dan flyer dari satu brief. Setiap desain keluar sebagai SVG dan PSD berlapis, PNG, dan JPG. Untuk percetakan, desain juga bisa dijadikan PDF siap cetak. Teks di PSD disimpan sebagai layer teks.
+Skill Claude yang membuat poster, feed, story, banner, flyer, dan desain kaos dari satu brief. Setiap desain keluar sebagai SVG dan PSD berlapis, PNG, dan JPG. Untuk percetakan, desain juga bisa dijadikan PDF siap cetak. Teks di PSD disimpan sebagai layer teks.
 
 ## Yang bisa diminta
 
 - **Semua gaya sekaligus:** kalau tidak menyebut gaya, skill membuat 29 gaya dari satu brief.
 - **Gaya tertentu:** "Batik dan Pop Art saja".
+- **Desain kaos:** "bikin 4 desain kaos hitam". Hasilnya PNG tembus pandang, SVG, PSD, dan foto kaosnya.
 - **Jumlah tertentu:** "3 poster saja".
 - **File siap cetak:** "siapkan untuk percetakan ukuran A4". Hasilnya PDF CMYK dengan bleed 3 mm, garis potong, dan teks vektor.
 - **Gambar yang lebih kaya:** lukisan, render 3D, atau foto suasana, kalau Claude punya alat gambar AI atau foto stok.
@@ -31,6 +32,7 @@ Skill membutuhkan Node.js dan akses ke npm untuk memasang pustaka dan font.
 |---|---|
 | `SKILL.md` | Skill lengkap: alur kerja, 29 gaya, copywriting, merek, foto, ukuran, dan pemeriksaan |
 | `studio.mjs` | Salinan kode ekspor yang juga tertulis di dalam `SKILL.md` |
+| `bahan/` | Foto kaos polos untuk pratinjau (buatan AI) |
 | `contoh/` | Contoh hasil |
 
 ## Contoh
@@ -39,6 +41,9 @@ Skill membutuhkan Node.js dan akses ke npm untuk memasang pustaka dan font.
 ![Tiga poster dengan patokan mutu baru](contoh/patokan-mutu.jpg)
 
 ![Empat poster: wajah sobek, arsip kolase, isi bentuk, zine maskot](contoh/selera-pinterest.jpg)
+
+### Desain kaos
+![Empat desain kaos](contoh/kaos.jpg)
 
 ### Tipografi
 ![Empat poster: huruf dibentuk, serif majalah, gotik, surat kaleng](contoh/tipografi.jpg)

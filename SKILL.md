@@ -1,6 +1,6 @@
 ---
 name: desainer-grafis
-description: Membuat poster, feed, story, banner, dan flyer langsung dalam 29 gaya, atau sejumlah dan segaya permintaan, lengkap dengan copywriting, foto, dan warna merek. Hasilnya SVG, PSD, PNG, JPG, dan PDF siap cetak CMYK.
+description: Membuat poster, feed, story, banner, flyer, dan desain kaos langsung dalam 29 gaya, atau sejumlah dan segaya permintaan, lengkap dengan copywriting, foto, dan warna merek. Hasilnya SVG, PSD, PNG, JPG, dan PDF siap cetak CMYK.
 ---
 
 # Desainer grafis
@@ -13,7 +13,7 @@ Setiap desain diserahkan dalam empat file: SVG dan PSD berlapis, lalu PNG dan JP
 
 1. **Baca brief.** Yang wajib ada: untuk apa, untuk siapa, dan fakta yang harus tercantum (nama, tanggal, tempat, harga, kontak). Tanyakan yang belum ada dalam satu pesan, paling banyak empat pertanyaan. Hal lain kamu putuskan sendiri dan sebutkan.
 2. **Tanyakan merek dan foto** di pesan yang sama kalau relevan: logo, warna, font, foto produk. Kalau tidak ada, lanjutkan tanpa itu.
-3. **Buat semua 29 gaya** dari daftar di bawah untuk satu brief. Itu hasil bawaannya, jadi jangan meminta pemakai memilih gaya dulu. Kalau pemakai menyebut satu atau beberapa gaya, buat yang itu saja. Kalau pemakai hanya menyebut jumlah, misalnya "3 poster saja", buat sebanyak itu dalam gaya berbeda yang paling cocok, pilih dengan tabel Menyarankan gaya. Kalau menyebut jumlah dan gaya, misalnya "3 poster Batik", buat sebanyak itu dalam gaya tersebut dengan judul dan ide gambar yang berbeda.
+3. **Kalau yang diminta kaos, hoodie, atau totebag, ikuti bagian Desain kaos** dan lewati aturan 29 gaya. Untuk yang lain, **buat semua 29 gaya** dari daftar di bawah untuk satu brief. Itu hasil bawaannya, jadi jangan meminta pemakai memilih gaya dulu. Kalau pemakai menyebut satu atau beberapa gaya, buat yang itu saja. Kalau pemakai hanya menyebut jumlah, misalnya "3 poster saja", buat sebanyak itu dalam gaya berbeda yang paling cocok, pilih dengan tabel Menyarankan gaya. Kalau menyebut jumlah dan gaya, misalnya "3 poster Batik", buat sebanyak itu dalam gaya tersebut dengan judul dan ide gambar yang berbeda.
 4. **Cari tren terbaru** sebelum mendesain, sekali untuk setiap brief baru, sesuai bagian Tren terbaru.
 5. **Tulis judul sebelum menggambar**, sesuai bagian Copywriting.
 6. **Cari satu ide gambar** yang lahir dari isi brief dan melengkapi judul. Bukan hiasan khas gaya yang bisa dipasang di brief mana pun.
@@ -276,6 +276,69 @@ Untuk foto stok, pakai yang lisensinya mengizinkan pemakaian komersial dan catat
 
 Buat semua gaya dalam satu ukuran dulu. Ukuran lain dibuat untuk desain yang dipilih pemakai. Untuk banyak ukuran, tulis satu fungsi `desain(W, H)` dan susun ulang letaknya untuk tegak dan mendatar. Jangan memotong atau meregangkan satu gambar. SVG, PSD, PNG, dan JPG memakai warna layar (RGB). Untuk percetakan, serahkan PDF dari bagian Siap cetak.
 
+## Desain kaos
+
+Pakai bagian ini kalau pemakai menyebut kaos, hoodie, totebag, sablon, distro, atau DTF. **Kaos bukan poster kecil.** Kainnya sudah menjadi latar, dan orang memakainya karena gambarnya keren, bukan karena infonya lengkap. Untuk kaos, aturan ini mengalahkan Patokan mutu poster, 29 gaya, dan daftar Ukuran.
+
+**Yang membuat kaos terlihat aneh, jadi jangan dilakukan:** latar persegi penuh, bingkai, panel info, tanggal dan alamat berderet, ikon atau ilustrasi datar kecil di tengah, gradasi halus, lima warna atau lebih, judul font netral, dan isian palsu seperti "EST. 1998" yang tidak ada di brief.
+
+**Hasil bawaan:** empat konsep yang benar-benar berbeda, masing-masing dengan foto kaosnya. Ikuti jumlah atau gaya yang disebut pemakai. Tanyakan paling banyak tiga hal: untuk siapa, warna kaos, dan cara cetaknya. Kalau tidak dijawab, pilih sendiri.
+
+### Aturan mutu
+
+1. **Satu gambar yang kuat**, mengisi 60 sampai 85% tinggi desain: hewan, bunga, patung, tangan, kendaraan, atau benda yang dekat dengan pembacanya. Pilih pose yang jelas siluetnya. Kalau tidak ada gambar yang kuat, buat hurufnya menjadi gambar.
+2. **Hitam putih kontras tinggi**, dijadikan satu tinta bertitik dengan `tinta`. Bagian gelap di kaos hitam dan bagian terang di kaos terang dibiarkan kosong, sehingga kainnya ikut menggambar.
+3. **Satu sampai tiga warna tinta.** Biasanya putih tulang atau hitam ditambah satu warna menyala.
+4. **Satu sampai tiga kata raksasa** selebar gambar, dilengkungkan atau dibentuk dengan `hurufBentuk`: gotik, sans sempit melengkung, tulisan sambung miring, atau huruf yang membentuk benda. Gambar menimpa huruf, dan huruf di belakangnya dilubangi mengikuti siluet. Semua huruf tetap terbaca.
+5. **Teks kecil paling banyak dua baris pendek** yang meneruskan judul. Kalimatnya seperti sesuatu yang ingin diucapkan pemakainya: "Jago" lalu "yang jago tidak banyak berkokok". Uji: maukah orang memakai kalimat ini di punggungnya?
+6. **Siluet luarnya tidak berbentuk kotak.** Kecilkan sampai 200 piksel: bentuknya harus tetap dikenali.
+7. **Terasa disablon.** Titik cetak pada gambar, `aus` tipis (0,2 sampai 0,3) pada huruf besar. Jangan memakai aus pada teks kecil.
+
+8. **Tepat di tengah.** Tepi kiri dan kanan desain berjarak sama dari tengah kanvas, dan badan atau wajah gambarnya juga jatuh di tengah, bukan hanya kotak fotonya: ekor atau sayap di satu sisi membuat hewan tampak bergeser. Teks kecil dibagi kiri dan kanan supaya seimbang. `mockup` menaruh desain di tengah badan kaos dan mencetak `PERIKSA` kalau desainnya berat sebelah. Betulkan sebelum diserahkan.
+
+Titik awal konsep, bukan cetakan: hewan di depan judul melengkung; gambar yang memudar menjadi garis; tulisan sambung menimpa bunga; huruf yang membentuk mata, api, atau wajah. Dalam satu paket, bedakan gambar, jenis huruf, dan warna kaosnya.
+
+Cari patokan dulu: buka Pinterest atau TikTok dengan kata "graphic tee back print" dan satu kata bidang pemakai. Ambil prinsipnya. Jangan meniru logo merek, tokoh, klub, band, atau karya orang, juga kalau diminta "mirip merek X".
+
+### Menyiapkan gambar
+
+Urutannya tetap: foto pemakai, lalu alat gambar AI atau stok, lalu bentuk SVG. Untuk gambar AI, minta "very high contrast black and white photograph, full body, fills 90 percent of the frame, isolated on a pure solid black background" untuk kaos gelap, atau "white background" untuk kaos terang, lalu "no text, no letters". Tanpa alat gambar, buat konsep yang hurufnya menjadi gambar. Jangan memaksakan hewan atau orang dari bentuk SVG sederhana, karena itu yang terlihat murahan.
+
+```bash
+node studio.mjs potong ayam.png ayam-p.png
+node studio.mjs tinta ayam-p.png ayam-t.png '#F2EDE1' gelap titik    # kaos gelap: bagian terang yang dicetak
+node studio.mjs tinta macan-p.png macan-t.png '#17150F' terang titik # kaos terang: bagian gelap yang dicetak; 'butir' untuk kesan fotokopi
+node studio.mjs siluet ayam-p.png ayam-s.png 7                       # untuk melubangi huruf di belakangnya
+```
+
+### Menulis desain
+
+Kanvas 1200 x 1600 untuk cetakan 36 x 48 cm di punggung atau dada. Untuk dada kiri, buat desain sendiri yang lebih sederhana, sekitar 9 cm. **Jangan membuat layer latar.** Pakai ukuran `gambar` yang sebanding dengan PNG hasil `potong`.
+
+```js
+import {layer,gambar,hurufBentuk,teks,lubang,aus,simpan} from './studio.mjs';
+const W=1200,H=1600,h=950,w=h*598/838,x=278,y=635;   // 598 x 838 = ukuran ayam-p.png
+const jago=hurufBentuk('Jago','UnifrakturCook',700,'#D3202A',(u,v)=>{const t=(2*u-1)**2;return[30+u*1140,45+90*t+v*(730-60*t)]});
+simpan('hasil/jago.svg',W,H,
+  layer('Huruf Jago',`<g mask="url(#m1)"><g filter="url(#aus)">${jago}</g></g>`)
+ +layer('Ayam',gambar('ayam-t.png',x,y,w,h))
+ +layer('Teks',teks('Kiri','YANG JAGO',40,1445,44,'Barlow Condensed',600,'#F2EDE1','start','letter-spacing="2"')
+  +teks('Kanan','TIDAK BANYAK',1160,1395,44,'Barlow Condensed',600,'#F2EDE1','end','letter-spacing="2"')
+  +teks('Kanan 2','BERKOKOK',1160,1445,44,'Barlow Condensed',600,'#F2EDE1','end','letter-spacing="2"')),
+  aus('aus',.22)+lubang('m1',W,H,gambar('ayam-s.png',x,y,w,h)));
+```
+
+```bash
+node studio.mjs ekspor hasil/jago.svg 3.5 '#17171A'              # sekitar 300 dpi; warna kaos hanya mengisi JPG
+node studio.mjs mockup hasil/jago.png hasil/jago-kaos.jpg '#17171A'   # foto kaos; foto kaos polos sendiri boleh jadi parameter keempat
+```
+
+Lihat hasilnya di foto kaos, bukan hanya desain datarnya. Kalau dari foto kecil belum menarik, ganti idenya, jangan menambah hiasan.
+
+### Menyerahkan
+
+Tunjukkan foto kaosnya dulu. Setelah konsep dipilih, serahkan PNG tembus pandang untuk DTF atau DTG, serta SVG dan PSD berlapis untuk sablon. Sebutkan jumlah tinta dan warna kaosnya. Kaos gelap biasanya butuh dasar putih di bawah tinta berwarna; tukang sablon yang membuatnya. Jangan membuat PDF CMYK dari bagian Siap cetak kecuali diminta percetakan. Katakan bahwa foto kaosnya hanya pratinjau, sebutkan gambar buatan AI, dan sarankan satu kaos contoh sebelum mencetak banyak.
+
 ## Siap cetak
 
 Buat PDF ini kalau pemakai menyebut cetak, percetakan, flyer, brosur, kartu nama, spanduk, atau X-banner. Kalau semua gaya dibuat sekaligus, buat PDF hanya untuk desain yang dipilih. Tanyakan ukuran jadinya dalam satu pertanyaan kalau belum disebut; kalau tidak dijawab, pakai A4.
@@ -317,7 +380,7 @@ node studio.mjs potong foto.jpg potong.png
 node studio.mjs duotone potong.png duo.png '#3A0F2B' '#FFB08A'
 ```
 
-Kalau npm tidak bisa diakses, katakan kepada pemakai bahwa PSD tidak bisa dibuat di sini, dan serahkan SVG-nya saja.
+Pemakaian pertama `mockup` mengunduh foto kaos polos dari repo skill ini. Kalau npm tidak bisa diakses, katakan kepada pemakai bahwa PSD tidak bisa dibuat di sini, dan serahkan SVG-nya saja.
 
 ## Menulis desain
 
@@ -366,7 +429,7 @@ Saat menyerahkan, ingatkan pemakai untuk memasang font dari folder `font/` sebel
 ## Kode studio.mjs
 
 ```js
-// studio.mjs: font | potong | stiker | duotone | kunci | kusut | lembar | ekspor | cetak. Juga modul pembantu untuk menulis SVG berlapis.
+// studio.mjs: font | potong | stiker | duotone | kunci | kusut | tinta | siluet | mockup | lembar | ekspor | cetak. Juga modul pembantu untuk menulis SVG berlapis.
 import fs from 'fs';import path from 'path';import opentype from 'opentype.js';
 const buf=p=>{const b=fs.readFileSync(p);return b.buffer.slice(b.byteOffset,b.byteOffset+b.length)};
 const fonts=()=>fs.existsSync('font')?fs.readdirSync('font').filter(f=>/\.ttf$/.test(f)).map(f=>{const o=opentype.parse(buf('font/'+f)),n=o.names.windows||o.names,g=k=>n[k]?.en;return{file:'font/'+f,o,fam:g('preferredFamily')||g('fontFamily'),wt:o.tables.os2.usWeightClass,ps:g('postScriptName')}}):[];
@@ -417,8 +480,38 @@ export const pita=(f,warna,tebal,x0=-60,x1=1140)=>warna.map((c,n)=>{const a=[],b
 // lencana bergerigi dan bintik kertas (bintik ditaruh di bawah layer teks)
 export const lencana=(x,y,r,isi,gigi=18,dalam=.86)=>`<path d="M${Array.from({length:gigi*2},(_,i)=>{const a=i*Math.PI/gigi,q=i%2?r*dalam:r;return(x+Math.cos(a)*q).toFixed(1)+' '+(y+Math.sin(a)*q).toFixed(1)}).join('L')}Z" fill="${isi}"/>`;
 export const bintik=(W,H,kuat=.16)=>({isi:`<rect x="-60" y="-60" width="${W+120}" height="${H+120}" filter="url(#bintik)"/>`,defs:`<filter id="bintik" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 ${(kuat*5).toFixed(2)} ${(-kuat*2).toFixed(2)}"/></filter>`});
-// SVG berlapis -> PNG, JPG, PSD, lalu PSD dibaca ulang dan dibandingkan
-export async function ekspor(src,S=2){
+// KAOS. foto -> satu warna tinta di latar tembus pandang. Bagian yang sewarna kain dibiarkan kosong, jadi kainnya sendiri yang tampak.
+// kain: 'gelap' (bagian terang foto dicetak) atau 'terang' (bagian gelap dicetak). raster: 'titik' (sablon) atau 'butir' (fotokopi)
+export async function tinta(p,out,{warna='#F2EDE1',kain='gelap',raster='titik',lebar=2400,kontras=1.5,detail=.9,geser=0,jarak=12}={}){
+ const{createCanvas,loadImage}=await kanvas(),i=await loadImage(p),k=await piksel(p,Math.min(i.width,1400)),n=nada(k),w=k.w,h=k.h,L=new Float32Array(w*h),A=k.d.data;
+ for(let q=0;q<L.length;q++)L[q]=A[q*4+3]>127?n(q*4):-1;
+ // kontras lokal: bandingkan tiap titik dengan rata-rata sekitarnya supaya bulu, urat, dan lipatan tetap tajam
+ const R=Math.round(w/28),I=new Float64Array((w+1)*(h+1)),N=new Float64Array((w+1)*(h+1));for(let y=0;y<h;y++)for(let x=0,a=0,b=0;x<w;x++){const v=L[y*w+x];if(v>=0){a+=v;b++}const o=(y+1)*(w+1)+x+1;I[o]=I[o-w-1]+a;N[o]=N[o-w-1]+b}
+ const c=createCanvas(w,h),g=c.getContext('2d'),d=g.createImageData(w,h);for(let y=0;y<h;y++)for(let x=0;x<w;x++){const q=y*w+x;if(L[q]<0)continue;const x0=Math.max(0,x-R),x1=Math.min(w,x+R),y0=Math.max(0,y-R),y1=Math.min(h,y+R),jml=T=>T[y1*(w+1)+x1]-T[y0*(w+1)+x1]-T[y1*(w+1)+x0]+T[y0*(w+1)+x0],rata=jml(I)/Math.max(1,jml(N));
+  let v=(L[q]-.5+(L[q]-rata)*detail)*kontras+.5;if(kain==='terang')v=1-v;d.data[q*4]=255*Math.min(1,Math.max(0,v+geser));d.data[q*4+3]=A[q*4+3]}
+ g.putImageData(d,0,0);const H=Math.round(lebar*h/w),o=createCanvas(lebar,H),z=o.getContext('2d');z.imageSmoothingQuality='high';z.drawImage(c,0,0,lebar,H);const D=z.getImageData(0,0,lebar,H),B=D.data,r=hex(warna),acak=derau(7),f=Math.PI/jarak;
+ for(let y=0;y<H;y++)for(let x=0;x<lebar;x++){const q=(y*lebar+x)*4,v=B[q]/255,u=raster==='titik'?.5+(Math.cos((x+y)*f*.7071*2)+Math.cos((x-y)*f*.7071*2))*.2:.5+(acak((x>>1)*.913+(y>>1)*57.31)-.5)*.8,s=B[q+3]<128?0:Math.min(1,Math.max(0,(v-u)*(raster==='titik'?5:3)+.5));B[q]=r[0];B[q+1]=r[1];B[q+2]=r[2];B[q+3]=255*s}
+ z.putImageData(D,0,0);fs.writeFileSync(out,o.toBuffer('image/png'));console.log(`${out}: ${lebar}x${H} piksel, satu tinta ${warna}`)}
+// foto terpotong -> siluet hitam yang dilebarkan, untuk melubangi huruf di belakang gambar
+export async function siluet(p,out,tebal=8){const m=await piksel(p,Math.min(1200,(await(await kanvas()).loadImage(p)).width)),{createCanvas}=await kanvas(),c=createCanvas(m.w,m.h),g=c.getContext('2d');for(let k=0;k<m.d.data.length;k+=4){m.d.data[k]=m.d.data[k+1]=m.d.data[k+2]=0;m.d.data[k+3]=m.d.data[k+3]>127?255:0}m.x.putImageData(m.d,0,0);g.drawImage(m.c,0,0);for(let a=0;a<48;a++)g.drawImage(m.c,Math.cos(a*Math.PI/24)*tebal,Math.sin(a*Math.PI/24)*tebal);fs.writeFileSync(out,c.toBuffer('image/png'))}
+// lubang: topeng SVG. Isi hitam melubangi layer yang memakai mask="url(#id)", sehingga kain terlihat di situ
+export const lubang=(id,W,H,isi)=>`<mask id="${id}" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="#fff"/>${isi}</mask>`;
+// tinta aus: filter untuk huruf besar, supaya terasa disablon dan sudah sering dicuci. kuat .3 sampai .6
+export const aus=(id='aus',kuat=.45)=>`<filter id="${id}" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".16 .2" numOctaves="4" seed="8" result="n"/><feColorMatrix in="n" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  14 0 0 0 ${(-2.2-kuat*5).toFixed(2)}" result="a"/><feComposite in="SourceGraphic" in2="a" operator="in"/></filter>`;
+// desain tembus pandang -> foto kaos. foto: kaos putih polos di latar lebih gelap. lebar dan atas dihitung dari lebar foto
+export async function mockup(p,out,kain='#17171A',{foto='kaos-polos.jpg',lebar=.34,atas=.235,tengah}={}){
+ const{createCanvas,loadImage}=await kanvas();if(!fs.existsSync(foto)){const r=await fetch('https://raw.githubusercontent.com/anugrahadhyaksa-code/Aksa---02/main/bahan/kaos-polos.jpg');if(!r.ok)throw Error('Foto kaos polos tidak bisa diunduh. Sediakan kaos-polos.jpg, atau tunjukkan JPG-nya saja');fs.writeFileSync(foto,Buffer.from(await r.arrayBuffer()))}
+ // foto bawaan berisi dua bagian: kaos di kiri, topengnya di kanan. Untuk foto lain, topengnya dibuat di sini
+ const f=await loadImage(foto),dua=f.width===f.height*2,w=2000,h=dua?2000:Math.round(f.height*w/f.width),lukis=(q,x0,lw)=>{const c=createCanvas(w,h),x=c.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(q,x0,0,lw,q.height,0,0,w,h);return{c,x,d:x.getImageData(0,0,w,h)}},m=lukis(f,0,dua?f.height:f.width),D=m.d.data;
+ let M=new Float32Array(w*h);if(dua){const t=lukis(f,f.height,f.height).d.data;M=M.map((_,a)=>t[a*4]/255)}else{const{removeBackground}=await import('@imgly/background-removal-node'),t=lukis(await loadImage(Buffer.from(await(await removeBackground(new Blob([fs.readFileSync(foto)],{type:/\.jpe?g$/i.test(foto)?'image/jpeg':'image/png'}),{model:'medium'})).arrayBuffer())),0,f.width).d.data;M=M.map((_,a)=>Math.min(1,Math.max(0,(t[a*4+3]-90)/140)))}
+ // garis tengah diukur dari badan kaos di foto, bukan dari tengah fotonya
+ if(tengah===undefined){let a=w,b=0;for(let y=Math.round(h*.62);y<h*.74;y++)for(let x=0;x<w;x++)if(M[y*w+x]>.5){a=Math.min(a,x);b=Math.max(b,x)}tengah=b>a?(a+b)/2/w:.5}
+ const v=[];for(let a=0;a<M.length;a+=7)if(M[a]>.9)v.push(terang(D,a*4));v.sort((a,b)=>a-b);const acuan=v[Math.floor(v.length*.6)],i=await loadImage(p),c=createCanvas(w,h),g=c.getContext('2d'),dw=w*lebar;g.imageSmoothingQuality='high';g.drawImage(i,w*tengah-dw/2,h*atas,dw,dw*i.height/i.width);
+ const T=g.getImageData(0,0,w,h).data,k=hex(kain),gelap=terang(k,0)<.35;for(let a=0;a<M.length;a++){if(!M[a])continue;const o=a*4,s=terang(D,o)/acuan,t=T[o+3]/255*.96,e=gelap?s**2.2:s,u=s**1.3;for(let n=0;n<3;n++)D[o+n]=D[o+n]*(1-M[a])+M[a]*Math.min(255,(k[n]*e+(gelap?Math.max(0,s-.8)*38:0))*(1-t)+T[o+n]*u*t)}
+ m.x.putImageData(m.d,0,0);fs.writeFileSync(out,m.c.toBuffer('image/jpeg',90));console.log(`${out}: ${w}x${h} piksel`);
+ let kiri=w,kanan=0,berat=0,jml=0;for(let a=0;a<M.length;a++){const t=T[a*4+3],x=a%w;if(t>60){kiri=Math.min(kiri,x);kanan=Math.max(kanan,x)}berat+=t*x;jml+=t}for(const[n,x]of[['tepi luar',(kiri+kanan)/2],['bobot tinta',berat/jml]]){const g=(x-w*tengah)/dw*100;if(Math.abs(g)>2.5)console.log(`  PERIKSA ${n} desain bergeser ${Math.abs(g).toFixed(1)}% ke ${g<0?'kiri':'kanan'} dari tengah kaos`)}}
+// SVG berlapis -> PNG, JPG, PSD, lalu PSD dibaca ulang dan dibandingkan. kain: warna kaos untuk JPG; PNG dan PSD tetap tembus pandang
+export async function ekspor(src,S=2,kain){
  const{Resvg}=await import('@resvg/resvg-js'),{DOMParser,XMLSerializer}=await import('@xmldom/xmldom'),{createCanvas,loadImage}=await kanvas(),{initializeCanvas,writePsdBuffer,readPsd}=await import('ag-psd');initializeCanvas(createCanvas);
  const base=src.replace(/\.svg$/,'');let raw=fs.readFileSync(src,'utf8').replace(/<style id="font">[\s\S]*?<\/style>\n?/,'');F=fonts();
  const root=new DOMParser().parseFromString(raw,'text/xml').documentElement,ser=new XMLSerializer(),els=n=>[...n.childNodes].filter(x=>x.nodeType===1);
@@ -436,11 +529,11 @@ export async function ekspor(src,S=2){
     const c=hex(at('fill'));sub.push({name:at('inkscape:label'),blendMode,canvas:await satu(t),text:{text:t.textContent,transform:[co,si,-si,co,px*S,py*S],antiAlias:'smooth',style:{font:{name:f.ps},fontSize:z*S,fillColor:{r:c[0],g:c[1],b:c[2]},tracking:Math.round((+at('letter-spacing')||0)/z*1000)},paragraphStyle:{justification:{end:'right',middle:'center'}[at('text-anchor')]||'left'}}})}
    children.push({name,opened:true,blendMode:'pass through',children:sub})}
   else children.push({name,blendMode,canvas:await satu(g)})}
- const png=render(raw),rata=createCanvas(PW,PH),cx=rata.getContext('2d');cx.fillStyle='#fff';cx.fillRect(0,0,PW,PH);cx.drawImage(await loadImage(png),0,0);
+ const png=render(raw),rata=createCanvas(PW,PH),cx=rata.getContext('2d');cx.fillStyle=kain||'#fff';cx.fillRect(0,0,PW,PH);cx.drawImage(await loadImage(png),0,0);
  fs.writeFileSync(base+'.png',png);fs.writeFileSync(base+'.jpg',rata.toBuffer('image/jpeg',92));
  const dpi=PW>=2400?300:72;fs.writeFileSync(base+'.psd',writePsdBuffer({width:PW,height:PH,canvas:rata,children,imageResources:{resolutionInfo:{horizontalResolution:dpi,verticalResolution:dpi,horizontalResolutionUnit:'PPI',verticalResolutionUnit:'PPI',widthUnit:'Inches',heightUnit:'Inches'}}},{trimImageData:true,noBackground:true,generateThumbnail:true}));
  fs.writeFileSync(src,raw.replace(/(<svg[^>]*>)/,`$1\n<style id="font">${[...dipakai].map(f=>`@font-face{font-family:"${f.fam}";font-weight:${f.wt};src:url(data:font/ttf;base64,${fs.readFileSync(f.file).toString('base64')})}`).join('')}</style>`));
- const psd=readPsd(fs.readFileSync(base+'.psd')),u=createCanvas(PW,PH),k=u.getContext('2d');let nt=0;const gb=l=>l.forEach(q=>{if(q.children)return gb(q.children);if(q.text)nt++;if(q.canvas){k.globalCompositeOperation=q.blendMode==='normal'?'source-over':q.blendMode.replace(' ','-');k.drawImage(q.canvas,q.left,q.top)}});gb(psd.children);
+ const psd=readPsd(fs.readFileSync(base+'.psd')),u=createCanvas(PW,PH),k=u.getContext('2d');if(kain){k.fillStyle=kain;k.fillRect(0,0,PW,PH)}let nt=0;const gb=l=>l.forEach(q=>{if(q.children)return gb(q.children);if(q.text)nt++;if(q.canvas){k.globalCompositeOperation=q.blendMode==='normal'?'source-over':q.blendMode.replace(' ','-');k.drawImage(q.canvas,q.left,q.top)}});gb(psd.children);
  const A=k.getImageData(0,0,PW,PH).data,B=cx.getImageData(0,0,PW,PH).data;let beda=0,n=0;for(let i=0;i<A.length;i+=52){beda+=Math.abs(A[i]-B[i]);n++}
  console.log(`${path.basename(base)}: ${PW}x${PH}, ${psd.children.length} layer, ${nt} teks, selisih PSD dan PNG ${(beda/n).toFixed(2)} dari 255`);peringatan.forEach(p=>console.log('  PERIKSA '+p));}
 // beberapa PNG -> satu lembar perbandingan, label dari nama file
@@ -507,5 +600,5 @@ export async function cetak(src,ukuran='a4',bleed=3,icc){
  if(cermin.length)console.log(`  Bleed sisi ${cermin.join(', ')} diisi cermin tepi gambar`);if(info.length)console.log(`  Teks ikut gambar (${dpi} dpi): ${info.join(' | ')}`);geser.forEach(x=>console.log(`  Warna ${x.h} tercetak kira-kira ${x.c}`));if(tinta>330)PERIKSA.push(`tinta ${tinta}% melebihi 330%`);PERIKSA.forEach(p=>console.log('  PERIKSA '+p));}
 if(process.argv[1]&&path.basename(process.argv[1])==='studio.mjs'){const[,,c,...a]=process.argv;
  if(c==='font'){fs.mkdirSync('font',{recursive:true});for(const q of a){const[pk,g]=q.split(':'),d=`node_modules/@expo-google-fonts/${pk}`;let ok=0;for(const s of fs.readdirSync(d))if((!g||s===g)&&fs.statSync(`${d}/${s}`).isDirectory())for(const f of fs.readdirSync(`${d}/${s}`))if(/\.ttf$/.test(f)){fs.copyFileSync(`${d}/${s}/${f}`,'font/'+f);ok++}if(!ok)console.log('Tidak ketemu:',q);for(const l of ['LICENSE_FONT','LICENSE'])if(fs.existsSync(`${d}/${l}`)){fs.copyFileSync(`${d}/${l}`,`font/LISENSI-${pk}.txt`);break}}console.log(fonts().map(f=>`${f.fam} ${f.wt}`).join('\n'))}
- else if(c==='potong')await potong(a[0],a[1]);else if(c==='stiker')await stiker(a[0],a[1],a[2],a[3],a[4]==='hp');else if(c==='duotone')await duotone(a[0],a[1],a[2],a[3],+(a[4]||1),a[5]==='asli');else if(c==='kunci')await kunci(a[0],a[1],+(a[2]||70));else if(c==='kusut')await kusut(a[0]);else if(c==='ekspor')await ekspor(a[0],+(a[1]||2));else if(c==='lembar')await lembar(...a);else if(c==='cetak')await cetak(a[0],a[1],+(a[2]||3),a[3]);else console.log('font | potong | stiker | duotone | kunci | kusut | lembar | ekspor | cetak')}
+ else if(c==='potong')await potong(a[0],a[1]);else if(c==='stiker')await stiker(a[0],a[1],a[2],a[3],a[4]==='hp');else if(c==='duotone')await duotone(a[0],a[1],a[2],a[3],+(a[4]||1),a[5]==='asli');else if(c==='kunci')await kunci(a[0],a[1],+(a[2]||70));else if(c==='kusut')await kusut(a[0]);else if(c==='tinta')await tinta(a[0],a[1],{warna:a[2],kain:a[3],raster:a[4]});else if(c==='siluet')await siluet(a[0],a[1],+(a[2]||8));else if(c==='mockup')await mockup(a[0],a[1],a[2],{foto:a[3]});else if(c==='ekspor')await ekspor(a[0],+(a[1]||2),a[2]);else if(c==='lembar')await lembar(...a);else if(c==='cetak')await cetak(a[0],a[1],+(a[2]||3),a[3]);else console.log('font | potong | stiker | duotone | kunci | kusut | tinta | siluet | mockup | lembar | ekspor | cetak')}
 ```
