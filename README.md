@@ -1,12 +1,14 @@
 # Desainer Grafis
 
-Skill Claude yang membuat poster, feed, story, banner, dan flyer dari satu brief. Setiap desain keluar sebagai SVG dan PSD berlapis, PNG, dan JPG. Teks di PSD disimpan sebagai layer teks.
+Skill Claude yang membuat poster, feed, story, banner, dan flyer dari satu brief. Setiap desain keluar sebagai SVG dan PSD berlapis, PNG, dan JPG. Untuk percetakan, desain juga bisa dijadikan PDF siap cetak. Teks di PSD disimpan sebagai layer teks.
 
 ## Yang bisa diminta
 
 - **Semua gaya sekaligus:** kalau tidak menyebut gaya, skill membuat 29 gaya dari satu brief.
 - **Gaya tertentu:** "Batik dan Pop Art saja".
 - **Jumlah tertentu:** "3 poster saja".
+- **File siap cetak:** "siapkan untuk percetakan ukuran A4". Hasilnya PDF CMYK dengan bleed 3 mm, garis potong, dan teks vektor.
+- **Gambar yang lebih kaya:** lukisan, render 3D, atau foto suasana, kalau Claude punya alat gambar AI atau foto stok.
 - **Bahan sendiri:** lampirkan foto, logo, warna merek, atau font TTF.
 
 Contoh permintaan:
@@ -51,10 +53,18 @@ Skill membutuhkan Node.js dan akses ke npm untuk memasang pustaka dan font.
 ### Foto, warna merek, dan banyak ukuran
 ![Contoh dengan foto](contoh/foto-dan-ukuran.jpg)
 
+### Lukisan, render 3D, dan foto dari AI
+![Tiga poster dengan gambar AI](contoh/gambar-ai.jpg)
+
+### PDF siap cetak
+![Warna layar dibandingkan dengan PDF siap cetak](contoh/siap-cetak.jpg)
+
 Merek, acara, alamat, dan harga di contoh adalah karangan. Foto kopi: Rachel Michetti, CC0, dari scikit-image.
 
 ## Batasan
 
-- File memakai warna RGB, belum CMYK siap cetak.
+- Skill tidak membawa alat gambar AI atau foto stok sendiri. Tanpa alat itu, gambar dibuat dari bentuk SVG.
+- PDF siap cetak disusun mengikuti PDF/X-1a, tetapi belum diperiksa dengan Acrobat Preflight atau dicetak sungguhan. Selain teks, isinya gambar 300 dpi, bukan vektor.
+- SVG, PSD, PNG, dan JPG tetap memakai warna RGB.
 - PSD sudah diperiksa dengan membacanya kembali lewat kode, tetapi belum diuji di Photoshop.
 - Di PSD, bentuk menjadi piksel. Versi vektornya ada di SVG.
