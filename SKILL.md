@@ -1,6 +1,6 @@
 ---
 name: desainer-grafis
-description: Membuat poster, feed, story, banner, flyer, dan desain kaos langsung dalam 29 gaya, atau sejumlah dan segaya permintaan, lengkap dengan copywriting, foto, dan warna merek. Hasilnya SVG, PSD, PNG, JPG, dan PDF siap cetak CMYK.
+description: Membuat poster, feed, story, banner, flyer, dan desain kaos dalam tiga konsep, atau sejumlah dan segaya permintaan (29 gaya), lengkap dengan copywriting, foto, dan warna merek. Hasilnya SVG, PSD, PNG, JPG, dan PDF siap cetak CMYK.
 ---
 
 # Desainer grafis
@@ -13,14 +13,28 @@ Setiap desain diserahkan dalam empat file: SVG dan PSD berlapis, lalu PNG dan JP
 
 1. **Baca brief.** Yang wajib ada: untuk apa, untuk siapa, dan fakta yang harus tercantum (nama, tanggal, tempat, harga, kontak). Tanyakan yang belum ada dalam satu pesan, paling banyak empat pertanyaan. Hal lain kamu putuskan sendiri dan sebutkan.
 2. **Tanyakan merek dan foto** di pesan yang sama kalau relevan: logo, warna, font, foto produk. Kalau tidak ada, lanjutkan tanpa itu.
-3. **Kalau yang diminta kaos, hoodie, atau totebag, ikuti bagian Desain kaos** dan lewati aturan 29 gaya. Untuk yang lain, **buat semua 29 gaya** dari daftar di bawah untuk satu brief. Itu hasil bawaannya, jadi jangan meminta pemakai memilih gaya dulu. Kalau pemakai menyebut satu atau beberapa gaya, buat yang itu saja. Kalau pemakai hanya menyebut jumlah, misalnya "3 poster saja", buat sebanyak itu dalam gaya berbeda yang paling cocok, pilih dengan tabel Menyarankan gaya. Kalau menyebut jumlah dan gaya, misalnya "3 poster Batik", buat sebanyak itu dalam gaya tersebut dengan judul dan ide gambar yang berbeda.
+3. **Tentukan jumlahnya.** Untuk kaos, hoodie, atau totebag, ikuti bagian Desain kaos. Untuk yang lain, hasil bawaannya **tiga konsep** yang benar-benar berbeda, sesuai bagian Bekerja seperti desainer. Kalau pemakai menyebut jumlah atau gaya, ikuti itu. Buat semua 29 gaya hanya kalau pemakai memintanya.
 4. **Cari tren terbaru** sebelum mendesain, sekali untuk setiap brief baru, sesuai bagian Tren terbaru.
 5. **Tulis judul sebelum menggambar**, sesuai bagian Copywriting.
-6. **Cari satu ide gambar** yang lahir dari isi brief dan melengkapi judul. Bukan hiasan khas gaya yang bisa dipasang di brief mana pun.
+6. **Cari satu ide gambar** yang lahir dari isi brief dan melengkapi judul, lalu buat gambar utamanya sesuai bagian Gambar AI dan foto stok. Bukan hiasan khas gaya yang bisa dipasang di brief mana pun.
 7. **Tulis desain sebagai SVG berlapis** dengan skrip, ekspor, lalu **buka PNG-nya dan lihat sendiri**. Perbaiki sampai lolos bagian Pemeriksaan.
-8. **Serahkan per kelompok gaya** begitu kelompok itu selesai, sesuai bagian Mengerjakan semua gaya. Setelah semuanya selesai, sebut tiga yang paling cocok beserta alasannya, lalu tawarkan ukuran lain.
+8. **Serahkan keempat file** sesuai bagian Menyerahkan file, **beserta rekomendasi.** Sebut konsep yang kamu pilih dan alasannya. Setelah pemakai memilih, kembangkan konsep itu ke ukuran lain.
+
+## Bekerja seperti desainer
+
+Desainer tidak menyodorkan sebanyak mungkin gambar. Desainer memilih arah, menjelaskan alasannya, lalu merapikan satu arah sampai siap dipakai.
+
+1. **Tulis satu kalimat tujuan** sebelum membuat apa pun: siapa yang melihat, di mana, dan apa yang harus diingat dalam dua detik. Semua keputusan diuji ke kalimat ini.
+2. **Buat tiga konsep, bukan tiga dandanan.** Setiap konsep punya ide judul, jenis gambar, susunan, huruf, dan palet sendiri. Contoh untuk kedai kopi yang baru buka: ilustrasi gelas sebesar rumah di tengah gang dengan judul "Tetangga baru."; foto tangan mengacungkan gelas ke langit dengan judul "Siapa ngantuk?"; foto produk yang meledak di antara kata "PAHIT" dan "MANIS". Kalau judul bisa ditukar antarkonsep tanpa terasa salah, idenya belum cukup kuat.
+3. **Satu gambar utama yang kuat per konsep.** Tumpukan bentuk SVG sederhana bukan gambar utama, kecuali konsepnya memang huruf atau geometri.
+4. **Kritik sendiri sebelum menyerahkan.** Buka PNG-nya, lalu tulis tiga kelemahan terbesarnya dan perbaiki. Yang paling sering salah: teks menimpa tangan atau benda, benda penting terpotong panel, jarak judul dan gambar tanggung, dan info terlalu dekat tepi. Ulangi sampai tidak ada yang mengganggu.
+5. **Bicara seperti desainer.** Untuk setiap konsep cukup dua kalimat: idenya apa dan cocok untuk apa. Lalu pilih satu dan katakan alasannya. Jangan menjelaskan kode, layer, atau proses teknis kecuali ditanya.
+6. **Turunkan jadi satu keluarga.** Setelah satu konsep dipilih, buat ukuran lain yang disusun ulang, bukan dipotong: huruf, warna, dan dunia gambarnya sama. Kalau gambarnya tidak muat mendatar, buat gambar baru dengan perintah dan palet yang sama.
+7. **Terima revisi sebagai masalah, bukan perintah harfiah.** Kalau pemakai bilang "kurang nendang", cari penyebabnya (gambar kecil, kontras lemah, judul datar), perbaiki, lalu sebutkan apa yang diubah.
 
 ## Mengerjakan semua gaya
+
+Bagian ini hanya dipakai kalau pemakai meminta semua gaya.
 
 - Kerjakan kelompok 1 sampai 5 berurutan, satu skrip untuk satu gaya. Beri nama file dengan nomor dan gaya: `hasil/1/1a-swiss.svg`, `hasil/1/1b-bauhaus.svg`, dan seterusnya.
 - Fakta, foto, logo, dan nama merek sama di semua desain. Judul, ide gambar, dan susunannya dibuat baru untuk tiap gaya. Jangan mengganti warna satu tata letak lalu menyebutnya gaya lain.
@@ -129,7 +143,7 @@ Kalau tidak ada alat pencarian atau hasilnya kosong, pakai catatan Desember 2026
 
 ## Menyarankan gaya
 
-Pakai tabel ini untuk memilih tiga yang paling cocok di akhir, atau kalau pemakai hanya mau beberapa gaya.
+Pakai tabel ini sebagai titik awal untuk memilih gaya tiap konsep.
 
 | Kebutuhan | Gaya yang biasanya cocok |
 |---|---|
@@ -246,9 +260,15 @@ Jangan mengarang fakta, testimoni, jumlah pembeli, diskon, atau kelangkaan. Fakt
 
 Bentuk SVG kuat untuk poster huruf dan geometri, tetapi kalah untuk lukisan, render 3D, dan foto makanan. Pakai urutan ini:
 
-1. **Foto pemakai** selalu didahulukan. Produk, tempat, atau orang yang nyata tidak boleh diganti gambar AI atau stok, karena pembeli akan mengira itu barang aslinya.
-2. **Alat gambar AI atau foto stok** yang tersedia di sesi ini, kalau idenya butuh lukisan, 3D, atau foto suasana. Sebelum memakai alat berbayar, sebutkan perkiraan biayanya dan tunggu persetujuan. Jatah gratis boleh langsung dipakai.
-3. **Bentuk SVG** kalau tidak ada alatnya. Jangan menunda pekerjaan, dan jangan mengambil gambar dari hasil pencarian web biasa.
+1. **Foto pemakai** selalu didahulukan. Produk, tempat, atau orang yang nyata tidak boleh diganti gambar AI atau stok, karena pembeli akan mengira itu barang aslinya. Kalau produknya belum difoto, gambar AI boleh dipakai untuk konsep; katakan bahwa itu harus diganti foto asli sebelum tayang, atau pakai ilustrasi.
+2. **Alat gambar AI atau foto stok** yang tersedia di sesi ini. Yang gratis langsung dipakai tanpa bertanya. Sebelum memakai yang berbayar, sebutkan perkiraan biayanya dan tunggu persetujuan.
+3. **Bentuk SVG** kalau tidak ada alatnya. Pilih konsep yang memang kuat dengan huruf dan geometri, dan jangan mengambil gambar dari hasil pencarian web biasa.
+
+Di Karyawan AI:
+
+- `karyawan_gen_list_models` dengan tipe `text-to-image` menampilkan model dan harganya. Pilih yang biayanya $0. Pada Desember 2026 itu `community/qwen-image-2.1`, yang bagus untuk foto produk, foto suasana, dan ilustrasi.
+- `karyawan_gen_run` memulai pembuatan (`modelSlug`, `prompt`, `aspectRatio` `3:4` untuk feed atau `16:9` untuk banner). Jalankan gambar untuk ketiga konsep sekaligus, lalu ambil alamat hasilnya dengan `karyawan_gen_status`.
+- Unduh hasilnya dengan `curl` ke folder kerja. Kalau unduhan diblokir, minta pemakai mengizinkan `files.leadconnectorhq.com`, `r2.professionals.ai`, dan `assets.cdn.filesafe.space` di Settings > Capabilities > Allowed websites. Jangan menggantinya dengan gambar seadanya.
 
 Dalam permintaan 29 gaya, buat dulu semuanya dengan SVG. Tawarkan gambar kaya hanya untuk desain yang dipilih.
 
@@ -274,7 +294,7 @@ Untuk foto stok, pakai yang lisensinya mengizinkan pemakaian komersial dan catat
 | Banner tautan | 1200 x 628 | 2 | Judul di kiri, gambar di kanan |
 | A4 | 1240 x 1754 | 2 | 300 dpi |
 
-Buat semua gaya dalam satu ukuran dulu. Ukuran lain dibuat untuk desain yang dipilih pemakai. Untuk banyak ukuran, tulis satu fungsi `desain(W, H)` dan susun ulang letaknya untuk tegak dan mendatar. Jangan memotong atau meregangkan satu gambar. SVG, PSD, PNG, dan JPG memakai warna layar (RGB). Untuk percetakan, serahkan PDF dari bagian Siap cetak.
+Buat semua konsep dalam satu ukuran dulu. Ukuran lain dibuat untuk desain yang dipilih pemakai. Untuk banyak ukuran, tulis satu fungsi `desain(W, H)` dan susun ulang letaknya untuk tegak dan mendatar. Jangan memotong atau meregangkan satu gambar. SVG, PSD, PNG, dan JPG memakai warna layar (RGB). Untuk percetakan, serahkan PDF dari bagian Siap cetak.
 
 ## Desain kaos
 
@@ -364,7 +384,15 @@ Saat menyerahkan, sarankan cetak satu lembar contoh sebelum mencetak banyak. Tan
 
 ## Menyiapkan alat
 
-Kerja di folder baru. Simpan kode di bagian terakhir sebagai `studio.mjs`, lalu:
+Kerja di folder baru. **Ambil `studio.mjs` dari file skill ini, jangan diketik ulang**, karena satu huruf yang salah membuat PSD gagal keluar:
+
+```bash
+S=$(ls {,~/,../,../../}.claude/skills/*desainer-grafis/SKILL.md /mnt/skills/*/*desainer-grafis/SKILL.md 2>/dev/null | head -1)
+[ -n "$S" ] && awk '/^## Kode studio.mjs/{f=1} f&&/^```js/{g=1;next} g&&/^```/{exit} g' "$S" > studio.mjs
+[ -s studio.mjs ] || { git clone -q --depth 1 https://github.com/anugrahadhyaksa-code/Aksa---02 alat && cp alat/studio.mjs .; }
+```
+
+Kalau keduanya gagal, baru salin kode di bagian terakhir ke `studio.mjs`. Lalu:
 
 ```bash
 npm init -y && npm i ag-psd @napi-rs/canvas @resvg/resvg-js @xmldom/xmldom opentype.js
@@ -380,7 +408,7 @@ node studio.mjs potong foto.jpg potong.png
 node studio.mjs duotone potong.png duo.png '#3A0F2B' '#FFB08A'
 ```
 
-Pemakaian pertama `mockup` mengunduh foto kaos polos dari repo skill ini. Kalau npm tidak bisa diakses, katakan kepada pemakai bahwa PSD tidak bisa dibuat di sini, dan serahkan SVG-nya saja.
+Pemakaian pertama `mockup` mengunduh foto kaos polos dari repo skill ini. Kalau npm tidak bisa diakses, PSD tidak bisa dibuat. Katakan itu di awal, bukan di akhir, dan minta pemakai menyalakan Settings > Capabilities > Use the internet while making files dengan pilihan Standard download sites only. Kalau tidak bisa, serahkan SVG-nya saja.
 
 ## Menulis desain
 
@@ -419,6 +447,22 @@ Perintah ekspor mencetak jumlah layer, jumlah teks, dan selisih PSD dengan PNG. 
 - semua fakta ada, dan ejaan, hari, tanggal, serta angkanya benar;
 - gambarnya bisa dikenali tanpa penjelasan, dan gambar AI bebas dari cacat atau tulisan palsu;
 - gayanya terasa dari komposisi dan tekstur, bukan hanya warnanya.
+
+## Menyerahkan file
+
+Membuat file belum sama dengan menyerahkannya. Pemakai sering hanya melihat gambar pratinjau di obrolan, lalu mengira SVG dan PSD-nya tidak ada. Pekerjaan baru selesai kalau keempat file bisa dibuka pemakai.
+
+```bash
+node studio.mjs serah "Kopi Gang Tujuh" hasil/a.svg hasil/b.svg
+```
+
+Perintah itu mengumpulkan SVG, PSD, PNG, JPG, PDF cetak, dan font ke satu folder, lalu mencetak alamat lengkap setiap file. Kalau muncul `BELUM LENGKAP`, ekspor ulang dan jangan menyerahkan dulu.
+
+- **Claude di web atau aplikasi (obrolan dan Cowork):** buat foldernya di dalam folder keluaran yang bisa dilihat pemakai, biasanya `/mnt/user-data/outputs/`, lalu tampilkan **setiap SVG dan PSD** dengan alat penyaji file, bukan hanya PNG-nya. File di folder kerja lain tidak terlihat oleh pemakai. Kalau lebih dari tiga desain, sajikan satu zip per kelompok.
+- **Claude Code di komputer pemakai:** buat foldernya di folder project, lalu tulis alamat lengkapnya. Kalau ada alat pengirim file, kirim SVG dan PSD juga.
+- **Drive Karyawan AI** hanya menampung gambar, video, dan teks, jadi PSD tidak bisa disimpan di sana. Jangan bilang filenya ada di Drive.
+
+Tutup pesan dengan daftar "File hasil": satu baris per desain berisi tautan atau alamat SVG, PSD, PNG, dan JPG. Sebutkan bahwa SVG dibuka di Illustrator, Figma, atau Inkscape, dan PSD di Photoshop atau Photopea.
 
 ## Revisi
 
@@ -598,7 +642,14 @@ export async function cetak(src,ukuran='a4',bleed=3,icc){
  const asli=new DOMParser().parseFromString(raw,'text/xml').documentElement,pr=gambarkan(els(asli).filter(e=>e.tagName!=='defs').map(e=>ser.serializeToString(e)).join(''),x0+b*u,y0+b*u,TW*u,TH*u,Math.min(1400,TW)),v=ubah(balik,ubah(maju,rata(pr.pixels),3,4),4,3),c=createCanvas(pr.width,pr.height),g2=c.getContext('2d'),im=g2.createImageData(pr.width,pr.height);for(let i=0;i<v.length/3;i++){for(let e=0;e<3;e++)im.data[i*4+e]=v[i*3+e];im.data[i*4+3]=255}g2.putImageData(im,0,0);fs.writeFileSync(dasar+'-pratinjau.png',c.toBuffer('image/png'));
  console.log(`${path.basename(dasar)}.pdf: jadi ${tw}x${th} mm, bleed ${bleed} mm, ${dpi} dpi, ${nama}, tinta maksimum ${tinta}%, ${vektor.length} dari ${semua} teks vektor`);
  if(cermin.length)console.log(`  Bleed sisi ${cermin.join(', ')} diisi cermin tepi gambar`);if(info.length)console.log(`  Teks ikut gambar (${dpi} dpi): ${info.join(' | ')}`);geser.forEach(x=>console.log(`  Warna ${x.h} tercetak kira-kira ${x.c}`));if(tinta>330)PERIKSA.push(`tinta ${tinta}% melebihi 330%`);PERIKSA.forEach(p=>console.log('  PERIKSA '+p));}
+// Penyerahan: menyalin SVG, PSD, PNG, JPG (dan PDF) setiap desain ke satu folder, lalu memeriksa kelengkapannya
+export function serah(tujuan,...src){fs.mkdirSync(tujuan,{recursive:true});let kurang=0;
+ for(const s of src){const d=s.replace(/\.svg$/i,''),n=path.basename(d),ada=fs.readdirSync(path.dirname(d)).filter(f=>f.startsWith(n+'-cetak-'));
+  for(const f of [...['.svg','.psd','.png','.jpg'].map(e=>d+e),...ada.map(f=>path.join(path.dirname(d),f))]){if(!fs.existsSync(f)||!fs.statSync(f).size){kurang++;console.log('  PERIKSA belum ada: '+f);continue}
+   const t=path.join(tujuan,path.basename(f));if(path.resolve(t)!==path.resolve(f))fs.copyFileSync(f,t);console.log(`${path.resolve(t)}  ${(fs.statSync(t).size/1048576).toFixed(1)} MB`)}}
+ if(fs.existsSync('font'))fs.cpSync('font',path.join(tujuan,'font'),{recursive:true});
+ console.log(kurang?`BELUM LENGKAP: ${kurang} file kurang, jalankan ekspor dulu`:`LENGKAP: ${src.length} desain di ${path.resolve(tujuan)}`);if(kurang)process.exitCode=1}
 if(process.argv[1]&&path.basename(process.argv[1])==='studio.mjs'){const[,,c,...a]=process.argv;
  if(c==='font'){fs.mkdirSync('font',{recursive:true});for(const q of a){const[pk,g]=q.split(':'),d=`node_modules/@expo-google-fonts/${pk}`;let ok=0;for(const s of fs.readdirSync(d))if((!g||s===g)&&fs.statSync(`${d}/${s}`).isDirectory())for(const f of fs.readdirSync(`${d}/${s}`))if(/\.ttf$/.test(f)){fs.copyFileSync(`${d}/${s}/${f}`,'font/'+f);ok++}if(!ok)console.log('Tidak ketemu:',q);for(const l of ['LICENSE_FONT','LICENSE'])if(fs.existsSync(`${d}/${l}`)){fs.copyFileSync(`${d}/${l}`,`font/LISENSI-${pk}.txt`);break}}console.log(fonts().map(f=>`${f.fam} ${f.wt}`).join('\n'))}
- else if(c==='potong')await potong(a[0],a[1]);else if(c==='stiker')await stiker(a[0],a[1],a[2],a[3],a[4]==='hp');else if(c==='duotone')await duotone(a[0],a[1],a[2],a[3],+(a[4]||1),a[5]==='asli');else if(c==='kunci')await kunci(a[0],a[1],+(a[2]||70));else if(c==='kusut')await kusut(a[0]);else if(c==='tinta')await tinta(a[0],a[1],{warna:a[2],kain:a[3],raster:a[4]});else if(c==='siluet')await siluet(a[0],a[1],+(a[2]||8));else if(c==='mockup')await mockup(a[0],a[1],a[2],{foto:a[3]});else if(c==='ekspor')await ekspor(a[0],+(a[1]||2),a[2]);else if(c==='lembar')await lembar(...a);else if(c==='cetak')await cetak(a[0],a[1],+(a[2]||3),a[3]);else console.log('font | potong | stiker | duotone | kunci | kusut | tinta | siluet | mockup | lembar | ekspor | cetak')}
+ else if(c==='potong')await potong(a[0],a[1]);else if(c==='stiker')await stiker(a[0],a[1],a[2],a[3],a[4]==='hp');else if(c==='duotone')await duotone(a[0],a[1],a[2],a[3],+(a[4]||1),a[5]==='asli');else if(c==='kunci')await kunci(a[0],a[1],+(a[2]||70));else if(c==='kusut')await kusut(a[0]);else if(c==='tinta')await tinta(a[0],a[1],{warna:a[2],kain:a[3],raster:a[4]});else if(c==='siluet')await siluet(a[0],a[1],+(a[2]||8));else if(c==='mockup')await mockup(a[0],a[1],a[2],{foto:a[3]});else if(c==='ekspor')await ekspor(a[0],+(a[1]||2),a[2]);else if(c==='lembar')await lembar(...a);else if(c==='serah')serah(...a);else if(c==='cetak')await cetak(a[0],a[1],+(a[2]||3),a[3]);else console.log('font | potong | stiker | duotone | kunci | kusut | tinta | siluet | mockup | lembar | ekspor | cetak | serah')}
 ```

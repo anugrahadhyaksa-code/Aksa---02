@@ -4,7 +4,7 @@ Skill Claude yang membuat poster, feed, story, banner, flyer, dan desain kaos da
 
 ## Yang bisa diminta
 
-- **Semua gaya sekaligus:** kalau tidak menyebut gaya, skill membuat 29 gaya dari satu brief.
+- **Tiga konsep dari satu brief:** masing-masing dengan ide, gambar, dan huruf sendiri, lalu satu direkomendasikan. Semua 29 gaya dibuat kalau diminta.
 - **Gaya tertentu:** "Batik dan Pop Art saja".
 - **Desain kaos:** "bikin 4 desain kaos hitam". Hasilnya PNG tembus pandang, SVG, PSD, dan foto kaosnya.
 - **Jumlah tertentu:** "3 poster saja".
